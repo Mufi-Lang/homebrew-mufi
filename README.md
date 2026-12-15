@@ -26,7 +26,7 @@ python version_bump.py <new_version> [options]
 - `--no-next-bump`: Disable automatic next minor version bump for experimental formula.
 
 ### Examples:
-```
+```sh
 # Update to version 0.9.1 with verification (requires files to exist on GitHub)
 python version_bump.py 0.9.1
 
