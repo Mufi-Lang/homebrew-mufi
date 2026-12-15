@@ -2,21 +2,21 @@ class Mufiz < Formula
   desc "Mufi Lang with Ziggyness"
   homepage "https://github.com/Mustafif/MufiZ"
 
-  version = "0.10.0"
+  version = "0.11.0"
 
-  url "https://github.com/Mustafif/MufiZ/releases/download/v0.10.0/mufiz_0.10.0_x86_64-linux.zip"
-  sha256 "4cd5d0b505e6bbc5e9f9162843fcc83e594c059fbea8e2df1a8cb3822214168e"
+  url "https://github.com/Mustafif/MufiZ/releases/download/v0.11.0/mufiz_0.11.0_x86_64-linux.zip"
+  sha256 "1d0679594118b6e0aa7d55bdd81c65fb8f698ad8a6f0cb908113b7599efe15e8"
   license "GPL-2.0-only"
 
   # URL and SHA256 hash for ARM Mac
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Mustafif/MufiZ/releases/download/v0.10.0/mufiz_0.10.0_aarch64-macos.zip"
-      sha256 "b2769da0f52eb27cf0a5e67ab19b10f7a75006ec553b8304c4b95137b825d2cd"
+      url "https://github.com/Mustafif/MufiZ/releases/download/v0.11.0/mufiz_0.11.0_aarch64-macos.zip"
+      sha256 "31000c0633bf14df9c150dc380531a30d61348110bc5c29a0ac478850f986a77"
     else
       # URL and SHA256 hash for Intel Mac
-      url "https://github.com/Mustafif/MufiZ/releases/download/v0.10.0/mufiz_0.10.0_x86_64-macos.zip"
-      sha256 "d9c4f33c5f2a5bee832e893965fcadd81ecbe08ee66d9178bae8a2b6c2a2db88"
+      url "https://github.com/Mustafif/MufiZ/releases/download/v0.11.0/mufiz_0.11.0_x86_64-macos.zip"
+      sha256 "f811f816a8b8ca031482ea405dd5df191381c41ef21fc5856510ba97f5cbe64f"
     end
   end
 
