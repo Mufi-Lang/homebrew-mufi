@@ -2,8 +2,6 @@ class Mufiz < Formula
   desc "Mufi Lang with Ziggyness"
   homepage "https://github.com/Mustafif/MufiZ"
 
-  version = "0.11.0"
-
   url "https://github.com/Mustafif/MufiZ/releases/download/v0.11.0/mufiz_0.11.0_x86_64-linux.zip"
   sha256 "1d0679594118b6e0aa7d55bdd81c65fb8f698ad8a6f0cb908113b7599efe15e8"
   license "GPL-2.0-only"
